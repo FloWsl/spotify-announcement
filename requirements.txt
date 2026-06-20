@@ -1,0 +1,8 @@
+# Core
+kokoro-onnx        # local neural TTS (pulls onnxruntime, numpy)
+winsdk             # read Windows "now playing" media session (Python <=3.12)
+# winrt-Windows.Media.Control   # use INSTEAD of winsdk on Python 3.13+
+# winrt-Windows.Foundation      #   (paired with the line above)
+
+# Optional - only needed for ANNOUNCE_MODE = "duck"
+pycaw              # per-app (Spotify) volume control via WASAPI
