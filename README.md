@@ -9,8 +9,8 @@ Windows system media session — the same source that powers the volume-flyout
 "now playing" card.
 
 ```
->> This song is: Bohemian Rhapsody, by Queen
->> Now playing: Of The Crop, by Yves Tumor
+>> This song is: Sleepwalker, by Parkway Drive
+>> Now playing: Sweet Child O Mine, by Guns N Roses
 ```
 
 ## How it works
