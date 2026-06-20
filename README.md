@@ -127,6 +127,18 @@ and change the synth call's language in `synth()` to `lang="fr-fr"`.
 the one-time model download. `HF_HUB_OFFLINE` is forced on so the model loader
 never reaches out.
 
+## Credits
+
+Built on open-source work — all credit to the original authors:
+
+- **Kokoro** TTS model — [hexgrad/kokoro](https://github.com/hexgrad/kokoro) (Apache-2.0)
+- **kokoro-onnx** runtime — [thewh1teagle/kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT)
+- **winsdk / pywinrt** — [pywinrt](https://github.com/pywinrt/pywinrt)
+- **pycaw** — [AndreMiras/pycaw](https://github.com/AndreMiras/pycaw)
+
 ## License
 
-MIT
+**MIT** — as open as it gets. You can use, copy, modify, merge, publish,
+distribute, sublicense, and sell this, for any purpose, commercial or not. The
+**only** condition is keeping the attribution: the copyright line and license
+notice (credit to the original work and its author). See [LICENSE](LICENSE).
